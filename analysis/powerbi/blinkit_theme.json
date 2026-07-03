@@ -1,0 +1,17 @@
+{
+  "name": "Blinkit Analytics Theme",
+  "dataColors": [
+    "#0C831F", "#F8CB46", "#2563EB", "#EC4899", "#F97316",
+    "#8B5CF6", "#06B6D4", "#EF4444", "#10B981", "#6366F1"
+  ],
+  "background": "#F1F5F9",
+  "foreground": "#0F172A",
+  "tableAccent": "#0C831F",
+  "good": "#10B981",
+  "neutral": "#F8CB46",
+  "bad": "#EF4444",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#0F172A" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#64748B" }
+  }
+}
