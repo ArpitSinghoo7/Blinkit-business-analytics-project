@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛒 Blinkit Business Analytics — End-to-End Data Analytics Project
 
 A complete, portfolio-grade **Business Intelligence** project for a quick-commerce
@@ -169,3 +170,7 @@ Open <http://localhost:3000>. Health check at `/api/health`.
 ## 📄 License
 
 MIT — free to use for learning and portfolio purposes.
+=======
+# Blinkit-business-analytics-project
+A feature-rich desktop application built with clean architecture, intuitive UI, and efficient functionality. Designed to provide a seamless user experience while showcasing software development best practices
+>>>>>>> 74c39c6fcf4d585cbbdc896a19c31e653a140bf2
